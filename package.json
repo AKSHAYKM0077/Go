@@ -1,0 +1,25 @@
+{
+  "name": "goquant-upgrade-system",
+  "version": "0.1.0",
+  "description": "GoQuant Program Upgrade & Migration System",
+  "scripts": {
+    "test": "anchor test",
+    "demo": "anchor test --skip-local-validator tests/full_flow_simulation.ts --features test-mode",
+    "build": "anchor build",
+    "build:test": "anchor build --features test-mode"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.3.9"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/mocha": "^10.0.6",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.3.3"
+  }
+}
+
